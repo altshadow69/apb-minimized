@@ -81,8 +81,8 @@
 
 ## Credits
 ```
- +  Leefekyn		— Mission Titles ( and now its been modified by AltShadow )
- +  Myamai			— Hosting Localization Resources Site [ https://myamai.neocities.org/apb/localization ]
- +  writch			— Hosting Config Tool Site [ https://apb.gallery/config ]
- +  xesurient		— Hosting Images Lookups [ https://xesurient.github.io/apb-tools/images ]
+ +  Leefekyn   —  Mission Titles ( its has been heavy modified by AltShadow )
+ +  Myamai     —  [ https://myamai.neocities.org/apb/localization ] Hosting Localization Resources Site
+ +  writch     —  [ https://apb.gallery/config ] Hosting Config Tool Site
+ +  Esurient   —  [ https://xesurient.github.io/apb-tools/images ] Hosting Images Lookups
 ```
