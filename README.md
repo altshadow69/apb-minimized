@@ -57,7 +57,7 @@
 > text markers will effects the map viewer tooltip and it only shows the icons with the break lines  
 > you can view more options in `[V] Options > [1] HUD Objective Markers` folders.
 - ### Minimized Combat Messages To A Single Alignment
-![Preview](https://i.imgur.com/idYdAVl.png)
+![Preview](https://i.imgur.com/i7VcW2W.png)
 - ### Minimized Overtime + Task Mission Text Notifier
 ![Preview](https://i.imgur.com/XXedsqn.png)
 - ### Weapons Loadout Categories With Icons
@@ -65,7 +65,7 @@
 - ### Minimized Reload Text
 ![Preview](https://i.imgur.com/ul5WghW.png)
 - ### Minimized Resupply Text
-![Preview](https://i.imgur.com/wiakqkZ.png)
+![Preview](https://i.imgur.com/IozMPzr.png)
 - ### Improved Buttom HUD Info + Vehicle Status
 ![Preview](https://i.imgur.com/yMooIfL.png)
 - ### Tooltip Icons
@@ -74,6 +74,8 @@
 ![Preview](https://i.imgur.com/5PSFcOA.png)
 - ### Transparent Loadout UI
 ![Preview](https://i.imgur.com/BBiF7Lm.png)
+- ### Minimized Minigame hub
+![Preview](https://i.imgur.com/cInMFih.png)
 
 - and much more.
 
